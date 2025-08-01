@@ -4,6 +4,10 @@ const cors = require('cors');
 const app = express();
 app.use(cors());
 
+app.get('/', (req, res) => {
+  res.send(" Backend is Live! Try /api/intern");
+});
+
 app.get('/api/intern', (req, res) => {
   res.json({
     name: "Jairaj Choudhary",
