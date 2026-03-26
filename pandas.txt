@@ -1,0 +1,81 @@
+pandas 
+	-> is used to get data from excel file
+-----------------------------------------------------------------------------------------------
+open cmd
+
+cd ../../python39/scripts
+
+pip install pandas
+
+--------------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data)
+-------------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data['name'])
+------------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.head(2))
+---------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.tail(2))
+---------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.size)
+--------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.shape)
+-------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.ndim)
+--------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data['salary'].min())
+----------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data['salary'].max())
+--------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data['name'].str.startswith('a'))
+---------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.sort_values(by='name'))
+-----------------------------------------------------------------------------
+import pandas as pd
+
+data=pd.read_csv("D:/emp.csv")
+
+print(data.describe())
